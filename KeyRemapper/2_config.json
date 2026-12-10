@@ -1,0 +1,9 @@
+{
+  "start_hotkey": "ctrl+shift+f1",
+  "stop_hotkey": "ctrl+shift+f2",
+  "autostart": false,
+  "show_log": true,
+  "mappings": [
+    { "from": "f8", "to": "f9" }
+  ]
+}
